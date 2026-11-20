@@ -1,6 +1,6 @@
 # Hall of Ranks privacy policy
 
-_Hall of Ranks, for Android and iOS. Effective 14 November 2026._
+_Hall of Ranks, for Android and iOS. Effective 21 November 2026._
 
 **The app collects no personal data.** Everything you type (your income, age, birthday, name or
 anything else) stays on your phone. The comparisons are calculated on your phone and are never sent
@@ -47,7 +47,6 @@ endorses the app.
 ## Changes and contact
 
 If this policy changes, the new version will be posted here with a new effective date. Questions:
-open an issue at
-[github.com/aguskresna/hall-of-ranks-data/issues](https://github.com/aguskresna/hall-of-ranks-data/issues).
+[agus.kresna.incorporated@gmail.com](mailto:agus.kresna.incorporated@gmail.com).
 
 © 2026 Agus Kresna. All rights reserved.
