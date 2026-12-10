@@ -1,6 +1,6 @@
 # Hall of Ranks privacy policy
 
-_Hall of Ranks, for Android and iOS. Effective 21 November 2026._
+_Hall of Ranks, for Android and iOS. Effective 10 December 2026._
 
 **The app collects no personal data.** Everything you type (your income, age, birthday, name or
 anything else) stays on your phone. The comparisons are calculated on your phone and are never sent
@@ -18,9 +18,20 @@ order to deliver the files and protect the service. We don't receive those detai
 them, and no analytics are switched on. Cloudflare's handling is described in its
 [privacy policy](https://www.cloudflare.com/privacypolicy/).
 
+## Exchange rates
+
+You can type an amount in any currency; the app converts it with the day's exchange rates. To get
+them it downloads the public list of rates (the same for everyone) from ExchangeRate-API
+(`open.er-api.com`), or, if that fails, from Frankfurter (`api.frankfurter.dev`, European Central
+Bank rates), at most about twice a day. The request carries nothing you typed: not the amount and
+not the currency you picked. Like any website, those services receive your device's IP address and
+basic request details; see the [ExchangeRate-API terms](https://www.exchangerate-api.com/terms)
+and [Frankfurter](https://frankfurter.dev). The conversion itself happens on your phone.
+
 ## What is stored on your phone
 
-The downloaded data files are kept on your phone so the app works offline. What you type is not saved
+The downloaded data files and exchange rates are kept on your phone so the app works offline. The
+app also remembers which currency you last typed amounts in. What you type is not saved
 after you leave a question. Uninstalling the app removes everything it stored.
 
 ## Sharing a result
