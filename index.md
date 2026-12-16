@@ -1,6 +1,6 @@
 # Hall of Ranks privacy policy
 
-_Hall of Ranks, for Android and iOS. Effective 10 December 2026._
+_Hall of Ranks, for Android and iOS. Effective 17 December 2026._
 
 **The app collects no personal data.** Everything you type (your income, age, birthday, name or
 anything else) stays on your phone. The comparisons are calculated on your phone and are never sent
@@ -8,7 +8,7 @@ anywhere.
 
 ## What the app downloads
 
-To compare you with official statistics, the app downloads public data files (for example income
+To compare you with public statistics, the app downloads public data files (for example income
 percentiles or life tables) from `hall-of-ranks-data.pages.dev`. These files are the same for
 everyone; the app never sends what you typed to get them.
 
@@ -30,9 +30,19 @@ and [Frankfurter](https://frankfurter.dev). The conversion itself happens on you
 
 ## What is stored on your phone
 
-The downloaded data files and exchange rates are kept on your phone so the app works offline. The
-app also remembers which currency you last typed amounts in. What you type is not saved
-after you leave a question. Uninstalling the app removes everything it stored.
+Only on your phone, never sent to us or anyone else:
+
+- The downloaded data files and exchange rates, so the app works offline.
+- The ranks you choose to keep in My ranks, with the answers that produced them, so you can open
+  them again. People's names you type for the "people you know" questions are kept with them.
+- The basics you may give once (your birth date, sex, country and yearly income) so questions can
+  fill them in, and your settings (look, language, currency, notification choice).
+- If you add the home-screen widget, it shows one of your kept ranks.
+
+Settings › Clear my ranks deletes the kept ranks, names and basics. Uninstalling the app removes everything
+it stored. If you save a backup file, it goes where you choose to put it. Android's own backup and
+phone-to-phone transfer (Google's service, if you have it turned on) can copy these settings and
+kept ranks to your new phone; the downloaded data files are left out and download again.
 
 ## Sharing a result
 
@@ -51,9 +61,10 @@ The app is not directed at children under 13. It collects no data from anyone, o
 
 ## Where the figures come from
 
-The statistics come from public sources such as the US Census Bureau, the National Center for Health
-Statistics, the UN, the World Bank, OpenDOSM and BPS. Each result names its sources. No agency
-endorses the app.
+The statistics come from public sources, mostly government statistics agencies and international
+organisations. Every source is listed, with a link, in the app's Data sources screen and in the
+Google Play description, and each result names the sources it uses. The app is independent: it is
+not affiliated with or endorsed by any government, agency or data publisher.
 
 ## Changes and contact
 
